@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<head>
+    <meta chraset="UTF-8">
+    <meta name="viewport" width="device-width initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <title>portfolio</title>
+    <style>
+        div{
+            align-items: center;
+        }
+        .navbar{
+           
+            display: flex;
+            justify-content:space-around;
+            /* margin:auto; */
+            /* padding:15px; */
+            /* border:2px solid black; */
+            
+           
+            font-size: 30px;
+        }
+        a{
+            color:gray;
+            text-decoration: none;
+        }
+       
+        .navbar button:hover{
+            color:black;
+            box-shadow:2px 2px 6px gray;
+        }
+        body{
+            text-align:left;
+            /* margin:5px; */
+            margin: 10;
+            padding: 0;
+            font-family: 'Times New Roman', Times, serif;
+            
+            /* margin:200px; */
+
+        }
+        .links{
+             gap: 10px;
+             word-spacing: 50px;
+             font-size: 20px;
+        }
+        .nav-button{
+            border-radius:12px;
+            height:50px;
+            width:150px;
+            align-content: right;
+            color:white;
+            background-color:blue;
+            border: 0;
+            font-size: medium;
+            align-items: right;
+           
+        }
+        .btn{
+            border-radius:12px;
+            color:white;
+            height:50px;
+            width:150px;
+            background-color:blue;
+            font-size: medium;
+        
+        }
+        .btn1{
+            border-radius:12px;
+            color:black;
+            height:50px;
+            width:150px;
+            font-size:medium;        
+
+        }
+        .btn1:hover{
+            color:white;
+            box-shadow:2px 2px 6px gray;
+            background-color:blue;
+
+        }
+       
+        .button{
+            display:flex;
+            padding:0px; 
+            gap:20px;
+        }
+
+        .btn:hover{
+            color:black;
+            font-size:medium;
+            box-shadow:2px 2px 6px gray;
+
+        }
+        
+        img{
+            /* border-radius:300px; */
+            height:500px;
+            width:500px;
+        }
+        a:hover{
+            color:purple;
+        }
+        .clr{
+            color:blue;
+            text-shadow:2px 2px 6px gray;
+            font-weight: bold;
+            font-size:30px;
+        }
+        .clr{
+            animation: h 5s;
+        }
+        @keyframes h{
+            from{
+                opacity:0;
+                    
+            }
+            to{
+                opacity:1;
+            }  
+        }
+        span{
+            font-weight: bold;
+            font-family:'Courier New', Courier, monospace;
+            color:blueviolet;
+        }
+        footer{
+            font-size: 20px;
+            margin:20px;
+            padding:20px;
+        }
+        .anim{
+            animation-name:color;
+            animation-duration: 10s;
+        }
+        @keyframes color{
+            0%{
+                color: blue;
+            }
+            25%{
+                color:chartreuse;
+            }
+            50%{
+                color: brown;
+            }
+            75%{
+                color: crimson;
+            }
+            100%{
+                color: darkmagenta;
+            }
+        }
+        .cls{
+            display:flex;
+            gap:20px;
+            justify-content: space-around;
+        }
+        .card{
+            border:1px solid black;
+            border-radius: 20px;
+            padding:5px;
+            width:40%;
+            height:20%;
+            font-size:15px;
+            font-family: 'Times New Roman', Times, serif;
+            text-align: center;
+        }
+        .card:hover{
+            background-color:blue;
+            color:white;
+            box-shadow:2px 2px 6px gray;
+            
+        }
+    </style>
+</head>
+<body style="background-color:whitesmoke;">
+    <div class="container">
+
+        <div class="navbar">
+            <div>
+            <p class="clr">Sai Lakshmi.
+            </div>
+            <div class="links">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Portfolio</a>
+                <a href="#">projects</a>
+                <a href="#">Contact</a>   
+            </div>
+                <button class='nav-button'>Let's Talk</button>  
+            </p>
+        </div>
+        <div style="display: flex; justify-content:space-around; padding: 0 32px;">
+            <div> 
+                <h1>Hi, I'm <span class="anim">Sai Lakshmi Darla</span>.</h1>
+                <p style="font-weight: bold; font-size:20px;">Welcome to my portfolio!!</p>
+                <p style="font-size:20px">I am passionate about web development.
+                    I enjoy learning HTML, CSS and JavaScript
+                    and building creative websites.    
+                </p>
+                <h3>Skills</h3>
+                <p>HTML | CSS | JS | Python | SQL</p>
+                <h3>Projects</h3>
+                <div class="cls">
+                <div class="card">
+                <h4>Malware detection & Classification system</h4>
+                <p>Modern website for preventing cyber crimes.</p>
+                </div>
+                <div class="card">
+                <h4>Placement Management system</h4>
+                <p>Creative Website for Placement data.</p>
+                </div>
+                </div><br><br>
+                <div class="button">
+                    <div>
+                    <button class="btn" type="submit">Hire Me</button>
+                    </div>
+                    <div>
+                    <button class="btn1" type="submit">Explore</button>
+                    </div>
+                </div>
+            
+            </div>
+            <div style="display:inline-flexbox;">
+                <img src="https://static.vecteezy.com/system/resources/previews/067/215/730/large_2x/smiling-confident-woman-with-arms-crossed-against-transparent-background-free-png.png" width="auto"> 
+            </div>    
+        </div><br>
+        <div style="display:flex; padding: 0 32px; gap:10px;">
+                <p style="font-size:20px;">Follow me on:</p>
+                <a href="mailto:durga.actimize">
+                    <i class="material-icons" style="font-size:40px;">email</i>
+                </a>
+                <span>
+                    <a href="https://www.linkedin.com/in/sai-lakshmi-durga-kumari-darla-b24a292b2/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BJtVF4o03SJKKGsYyjCxSdw%3D%3D">
+                    <i class="material-icons" style="font-size:40px;">linkedin</i>
+                    </a>
+                </span>
+        </div>
+        
+</body>
+</html>
